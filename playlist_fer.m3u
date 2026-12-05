@@ -1148,3 +1148,100 @@ http://governosptx.org:80/3llohwk4g9/kwf099q30o/35258.ts
 
 #EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER HD ²" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" group-title="CANAIS: FILMES E SÉRIES ✨",WARNER HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35259.ts
+
+#EXTINF:-1 tvg-logo="https://goo.gl/SkSqFt" group-title="Desenhos", CARTOON NETWORK 
+http://95.211.149.215:8081/look/cartoon/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://goo.gl/UIsjox" group-title="Infantil", ANIME TV 
+http://video7.stream.mx:1935/raxatv/raxatv/chunklist_w884577146.m3u8
+
+#EXTINF:-1 tvg-logo="https://goo.gl/UPg5qC" group-title="Infantil", ANIME TV (2) 
+http://wse.stmip.in:1935/rtguarany/rtguarany/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://goo.gl/7Y4hBP" group-title="desenhos", GLOOB 
+http://187.49.86.238:10000/bysid/94
+
+#EXTINF:-1 tvg-logo="https://goo.gl/woxJvM" group-title="Filmes e Séries", HISTORY HD 
+http://wse.stmip.in:1935/rtguarany/rtguarany/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://goo.gl/vLnxcr" group-title="INFANTIL",DESENHOS 
+http://wowza2.netpoint.com.br/viamorena/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s20.postimg.org/p5rnmwxot/Disney_Channel.png" group-title="Desenhos",DISNEY CHANNEL 
+http://tv.ec.cx:1935/WSZF8sTB/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s20.postimg.org/e7rgp8w3t/nick.png" group-title="Infantil",NICKELODEON 
+http://tv.ec.cx:1935/BY8EMBQP/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s20.postimg.org/7rlpqry4p/Megapix.png" group-title="",MEGAPIX 
+http://5.79.68.138:8081/look/megapix/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s20.postimg.org/7rlpqry4p/Megapix.png" group-title="",MEGAPIX
+http://5.79.68.138:8081/look/megapix/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="http://s9.postimg.org/vd00n5o4b/telecineaction.png" group-title="",TELECINE ACTION 
+http://live-s101.abweb.com/liveabs101/ngrp:action.stream_bis/chunklist_f1tv_b1096000.m3u8
+
+#EXTINF:-1 tvg-logo="http://clarotv.claro.com.br/image/Get/453" group-title="",TELECINE PIPOCA 
+http://5.79.68.138:8081/look/tcpipoca/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://clarotvlojaonline.com.br/img/channels/20151112151535-canal-telecine-touch-hd.png" group-title="",TELECINE TOUCH 
+http://187.49.86.238:10000/bysid/63 
+
+#EXTINF:-1 tvg-logo="https://goo.gl/4HigWR" group-title="",TELECINE TAUCH 
+http://187.49.86.238:10000/bysid/63
+
+#EXTINF:-1 tvg-logo="https://goo.gl/OngVqc" group-title"",HBO 2 
+http://187.49.86.238:10000/bysid/69
+
+#EXTINF:0 type="stream" channelId="2711" , NICKTOONS 
+http://208.86.19.13:8080/live/15.stream/index.m3u8
+
+#EXTINF:-1 tvg-id="Paramount Channel" tvg-logo="http://s31.postimg.org/f9lq0eei3/paramount.png" group-title="Filmes e Séries",PARAMOUNT 
+http://187.49.86.238:10000/bysid/49 
+
+
+#EXTINF:-1 tvg-logo="https://goo.gl/Qm5ykH" group-title="CANAIS DE DOCUMENTARIOS",[COLOR orange](CANAIS DE DOCUMENTARIOS)[/COLOR]
+http://
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Documentários", RT DOCUMENTARY CHANNEL 
+http://RTCDN.api.visionip.tv/live/ASHTTP/rtcdn-rtcdn-doc-hsslive-25f-16x9-MB/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://www.vectorsland.com/imgd/l7230-discovery-hd-theater-logo-96334.png" group-title="variedades" ,DISCOVERY THEATER 
+http://5.79.68.138:8081/look/discovery/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s20.postimg.org/plh7s2h6x/History_Channel.png" group-title="canais digitalsbl 2",HISTORY CHANNEL HD 
+http://5.79.68.138:8081/look/history/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://goo.gl/95qAWJ" group-title="DOCUMENTARIOS",H2 
+http://fluvod1.giniko.com/all-documentaries/all-documentaries/tracks-1,6/index.m3u8
+
+#EXTINF:-1 tvg-logo="http://listaiptvbrasil.com/logos/rt.png" group-title="RUSSIA", RT DOCUMENTARY CHANNEL 
+http://rt.ashttp.visionip.tv:1935/live/RT_Doc-SD/livestream.m3u8
+
+#EXTINF:-1 tvg-logo="http://oi67.tinypic.com/zmdytk.jpg",DW 2 
+http://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/index_4_av-p.m3u8
+
+#EXTINF:-1 tvg-logo="http://oi67.tinypic.com/zmdytk.jpg",DW 4 
+http://dwstream5-lh.akamaihd.net/i/dwstream5_live@124540/index_4_av-p.m3u8
+
+#EXTINF:-1 tvg-logo="http://oi67.tinypic.com/2m4ss2f.jpg",DISCOVERY CHANNEL 
+http://187.49.86.238:10000/bysid/120
+
+#EXTINF:-1 tvg-logo="http://oi67.tinypic.com/2m4ss2f.jpg",DISCOVERY CHANNEL 
+http://live-s102.abweb.com/liveabs102/ngrp:animaux.stream_bis/chunklist_f1tv_b1096000.m3u8
+
+#EXTINF:-1 tvg-logo="https://lut.im/7e56RrpX1R/o5azQfqrk8DY0sAg.png" group-title="EUA", ANIMAL PLANET L!VE HD 
+http://iphone-streaming.ustream.tv/uhls/12762028/streams/live/iphone/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://goo.gl/5fWGAK" group-title="TV INTERNACIONAL",[COLOR orange](NOTICIAS E VARIEDADES)[/COLOR]
+http://
+
+#EXTINF:-1 tvg-logo="https://voxpoptv.files.wordpress.com/2011/07/tvi.png" group-title="Filmes e Séries",TVI (01) 
+http://video-live.iol.pt:1935/live_tvi/smil:LIVE_TVI/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://voxpoptv.files.wordpress.com/2011/07/tvi.png" group-title="Filmes e Séries",TVI (02) 
+http://video-live.iol.pt:1935/live_tvi/LIVE_TVI-2/livestream.m3u8
+
+#EXTINF:-1 tvg-logo="https://voxpoptv.files.wordpress.com/2011/07/tvi.png" group-title="Filmes e Séries",TVI (03) 
+http://video-live.iol.pt:1935/live_tvi+/smil:LIVE_TVI+/playlist.m3u8
